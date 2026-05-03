@@ -1,0 +1,120 @@
+.expertise {
+  background: rgba(244, 63, 94, 0.015);
+}
+
+body.dark .expertise {
+  background: rgba(244, 63, 94, 0.025);
+}
+
+.expertise__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1.5rem;
+}
+
+.expertise-card {
+  position: relative;
+  border-radius: 0.875rem;
+  padding: 2rem 1.75rem;
+  border: 1px solid var(--border-light);
+  background: #fff;
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: default;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 13rem;
+}
+
+body.dark .expertise-card {
+  background: #1a1028;
+  border-color: var(--border-dark);
+}
+
+.expertise-card--hover {
+  border-color: transparent;
+  box-shadow: 0 20px 45px rgba(244, 63, 94, 0.13);
+}
+
+.expertise-card__glow {
+  position: absolute;
+  inset: 0;
+  border-radius: 0.875rem;
+  background: linear-gradient(135deg, rgba(244, 63, 94, 0.09) 0%, transparent 60%);
+  opacity: 0;
+  transition: opacity 0.4s;
+  pointer-events: none;
+}
+
+.expertise-card--hover .expertise-card__glow {
+  opacity: 1;
+}
+
+.expertise-card__icon {
+  width: 2.75rem;
+  height: 2.75rem;
+  border-radius: 0.5rem;
+  background: #fff0f3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  margin-bottom: 1.1rem;
+  border: 1px solid rgba(244, 63, 94, 0.2);
+}
+
+body.dark .expertise-card__icon {
+  background: rgba(244, 63, 94, 0.12);
+}
+
+.expertise-card__title {
+  font-weight: 600;
+  font-size: 1rem;
+  margin-bottom: 0.55rem;
+  color: #1f2937;
+}
+
+body.dark .expertise-card__title {
+  color: #f9fafb;
+}
+
+.expertise-card__desc {
+  font-size: 0.855rem;
+  color: #6b7280;
+  line-height: 1.75;
+}
+
+body.dark .expertise-card__desc {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.expertise-card__link {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.855rem;
+  font-weight: 500;
+  text-decoration: none;
+  color: #374151;
+  margin-top: 1.5rem;
+  position: relative;
+  z-index: 1;
+  transition: color 0.3s;
+}
+
+body.dark .expertise-card__link {
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.expertise-card--hover .expertise-card__link {
+  color: #f43f5e;
+}
+
+.expertise-card__arrow {
+  transition: transform 0.3s;
+}
+
+.expertise-card--hover .expertise-card__arrow {
+  transform: translateX(4px);
+}

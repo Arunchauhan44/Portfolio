@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Ovo&display=swap');
+
+:root {
+  --rose: #f43f5e;
+  --rose-light: #ffe4e6;
+  --rose-mid: #fecdd3;
+  --dark-bg: #0f0a1a;
+  --dark-card: #1a1028;
+  --dark-hover: #22153a;
+  --light-hover: #fdf2f8;
+  --gray-text: #6b7280;
+  --border-light: #e5e7eb;
+  --border-dark: rgba(255, 255, 255, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Outfit', sans-serif;
+  background: #ffffff;
+  color: #111827;
+  overflow-x: hidden;
+  line-height: 1.8;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+body.dark {
+  background: var(--dark-bg);
+  color: #f1f5f9;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+button {
+  cursor: pointer;
+  font-family: inherit;
+  border: none;
+  background: none;
+}
+
+img {
+  max-width: 100%;
+}
+
+::-webkit-scrollbar {
+  width: 5px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--rose);
+  border-radius: 3px;
+}
+
+.section {
+  width: 100%;
+  padding: 5rem 12%;
+  scroll-margin-top: 5rem;
+}
+
+.section-tag {
+  text-align: center;
+  font-family: 'Ovo', serif;
+  font-size: 1.1rem;
+  color: var(--gray-text);
+  margin-bottom: 0.5rem;
+}
+
+body.dark .section-tag {
+  color: rgba(255, 255, 255, 0.45);
+}
+
+.section-title {
+  text-align: center;
+  font-family: 'Ovo', serif;
+  font-size: clamp(2rem, 4vw, 3rem);
+  margin-bottom: 0.5rem;
+}
+
+.section-desc {
+  text-align: center;
+  max-width: 40rem;
+  margin: 0.75rem auto 3.5rem;
+  font-family: 'Ovo', serif;
+  color: var(--gray-text);
+  font-size: 0.97rem;
+  line-height: 1.85;
+}
+
+body.dark .section-desc {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+@media (max-width: 1024px) {
+  .section {
+    padding: 4rem 8%;
+  }
+}
+
+@media (max-width: 768px) {
+  .section {
+    padding: 3.5rem 5%;
+  }
+  .section-title {
+    font-size: clamp(1.75rem, 6vw, 2.5rem);
+  }
+}

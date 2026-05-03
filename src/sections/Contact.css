@@ -1,0 +1,129 @@
+.contact {
+  background: radial-gradient(ellipse at 50% 0%, rgba(244, 63, 94, 0.05) 0%, transparent 60%);
+}
+
+.contact__chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-bottom: 2.75rem;
+}
+
+.contact-chip {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.55rem 1.1rem;
+  border-radius: 9999px;
+  border: 1px solid var(--border-light);
+  background: #fff;
+  color: #374151;
+  font-size: 0.855rem;
+  text-decoration: none;
+  transition: all 0.3s;
+}
+
+body.dark .contact-chip {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: var(--border-dark);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.contact-chip:hover {
+  border-color: #f43f5e;
+  background: rgba(244, 63, 94, 0.07);
+  color: #f43f5e;
+}
+
+.contact__form {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+.contact__form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 1.1rem;
+  margin-bottom: 1.1rem;
+}
+
+.contact__input {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 0.5px solid #9ca3af;
+  border-radius: 0.5rem;
+  background: #fff;
+  color: #111827;
+  font-family: 'Outfit', sans-serif;
+  font-size: 1rem;
+  outline: none;
+  transition: border-color 0.3s;
+}
+
+body.dark .contact__input {
+  background: rgba(255, 255, 255, 0.04);
+  border-color: rgba(255, 255, 255, 0.18);
+  color: #f1f5f9;
+}
+
+.contact__input:focus {
+  border-color: #f43f5e;
+}
+
+.contact__input::placeholder {
+  color: #9ca3af;
+}
+
+body.dark .contact__input::placeholder {
+  color: rgba(255, 255, 255, 0.3);
+}
+
+.contact__textarea {
+  resize: vertical;
+  margin-bottom: 1.25rem;
+}
+
+.contact__submit-wrap {
+  display: flex;
+  justify-content: center;
+}
+
+.contact__submit {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.75rem 2.25rem;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  border: none;
+  border-radius: 9999px;
+  font-family: 'Ovo', serif;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+body.dark .contact__submit {
+  background: transparent;
+  border: 0.5px solid rgba(255, 255, 255, 0.35);
+}
+
+.contact__submit:hover {
+  background: #f43f5e;
+  border-color: #f43f5e;
+}
+
+.contact__success {
+  text-align: center;
+  color: #10b981;
+  margin-top: 1rem;
+  font-family: 'Ovo', serif;
+  font-size: 0.95rem;
+}
+
+@media (max-width: 540px) {
+  .contact__form-row {
+    grid-template-columns: 1fr;
+  }
+}
